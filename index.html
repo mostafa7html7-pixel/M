@@ -1,0 +1,1446 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>العلم والتنمية تك</title>
+    <title>العلم والتنمية تك 2027 | منصة التوعية والتعلم والتطوع</title>
+    
+    <!-- وسوم تحسين محركات البحث (SEO) -->
+    <meta name="description" content="منصة العلم والتنمية تك 2027 - بوابتك للتعلم، التوعية، والتطوع. شارك في مبادراتنا لعام 2027 واجمع النقاط للحصول على جوائز قيمة وتطوير مهاراتك التقنية.">
+    <meta name="keywords" content="العلم والتنمية تك 2027, تطوع 2027, تعلم تقني، جوائز الطلاب، منصة توعية، العلم والتنمية">
+    <meta name="author" content="العلم والتنمية تك">
+    <meta name="robots" content="index, follow">
+
+    <!-- تهيئة المشاركة على الشبكات الاجتماعية (Open Graph) -->
+    <meta property="og:title" content="العلم والتنمية تك 2027">
+    <meta property="og:description" content="انضم إلينا في منصة العلم والتنمية تك لعام 2027. تعلم، تطوع، واربح مكافآت.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://science-and-development-11a41.firebaseapp.com/og-image.jpg"> <!-- استبدله برابط شعارك لاحقاً -->
+
+    <!-- البيانات المنظمة لـ Google Search Console -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "العلم والتنمية تك 2027",
+      "url": "https://science-and-development-11a41.firebaseapp.com/",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "{search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    }
+    </script>
+
+    <!-- استدعاء Tailwind CSS للتصميم -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <!-- استدعاء FontAwesome للأيقونات -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        body { font-family: 'Tajawal', sans-serif; }
+
+        /* نظام الألوان الاحترافي */
+        :root {
+            --bg-body: #020617; 
+            --bg-card: rgba(15, 23, 42, 0.7);
+            --text-main: #f8fafc;
+            --border-glow: rgba(255, 255, 255, 0.08);
+            --accent-primary: #3b82f6; /* Slate Blue */
+            --card-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+        }
+
+        @keyframes mesh-gradient {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        body.light-mode {
+            --bg-body: #ffffff; /* الأبيض النقي */
+            --bg-card: rgba(241, 245, 249, 0.8);
+            --text-main: #0f172a; /* الأزرق الكلاسيكي */
+            --border-glow: rgba(15, 23, 42, 0.1);
+            --accent-primary: #1e3a8a; /* Classic Navy */
+            --card-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.07);
+        }
+
+        body { 
+            background: var(--bg-body); 
+            background-image: linear-gradient(-45deg, #020617, #0f172a, #1e1b4b, #020617);
+            background-size: 400% 400%;
+            animation: mesh-gradient 15s ease infinite;
+            color: var(--text-main); 
+            background-attachment: fixed; 
+            transition: background 0.5s ease, color 0.3s ease; 
+        }
+
+        body.light-mode { background-image: none; background: #ffffff; }
+
+        /* أنماط إضافية بسيطة */
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        .view-section { display: none; opacity: 0; transform: translateY(10px); transition: all 0.4s ease; }
+        .view-section.active { display: block; opacity: 1; transform: translateY(0); }
+        #loader { transition: opacity 0.3s ease; }
+        
+        /* زجاج احترافي مع حدود مضيئة */
+        .glass-card {
+            background: var(--bg-card);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid var(--border-glow);
+            box-shadow: var(--card-shadow);
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        .glass-card:hover { border-color: var(--accent-primary); transform: translateY(-8px) scale(1.01); box-shadow: 0 20px 40px rgba(0,0,0,0.4); }
+        
+        /* القائمة الجانبية */
+        #sidebar { 
+            transform: translateX(100%); 
+            transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1); 
+            background: var(--bg-body);
+        }
+        #sidebar.open { transform: translateX(0); }
+        #sidebar-overlay { display: none; opacity: 0; transition: opacity 0.3s ease; }
+        #sidebar-overlay.open { display: block; opacity: 1; }
+        
+        .sidebar-link.active { background: rgba(59, 130, 246, 0.1); color: var(--accent-primary); border-right: 4px solid var(--accent-primary); }
+        
+        /* عارض الصور */
+        #image-viewer { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.9); z-index: 9999; align-items: center; justify-content: center; backdrop-filter: blur(8px); cursor: zoom-out; }
+        #image-viewer img { max-width: 90%; max-height: 90%; border-radius: 12px; box-shadow: 0 0 50px rgba(0,0,0,0.5); transform: scale(0.9); transition: transform 0.3s ease; }
+        #image-viewer.active { display: flex; }
+        #image-viewer.active img { transform: scale(1); }
+
+        .admin-tab-btn.active { background: var(--accent-primary); color: white; box-shadow: 0 8px 20px rgba(37, 99, 235, 0.4); transform: translateY(-2px); }
+
+        /* الحاوية الذهبية المميزة */
+        .royal-gold-card {
+            background: linear-gradient(135deg, #fbbf24 0%, #d97706 50%, #b45309 100%);
+            box-shadow: 0 10px 30px -5px rgba(217, 119, 6, 0.4), inset 0 0 15px rgba(255,255,255,0.3);
+            border: 2px solid #fcd34d;
+        }
+
+        .glass-header { background: var(--bg-card); backdrop-filter: blur(16px); }
+        
+        /* تخصيص الألوان المطلوبة */
+        .text-classic-navy { color: #0f172a; }
+        .bg-emerald-jewel { background-color: #10b981; }
+        .bg-burnt-orange { background-color: #ea580c; }
+        .bg-burgundy { background-color: #991b1b; }
+        .text-slate-blue { color: #64748b; }
+
+        
+        /* نظام التنبيهات */
+        #toast-container { position: fixed; bottom: 20px; left: 20px; z-index: 9999; }
+        .toast { 
+            padding: 14px 28px; 
+            border-radius: 16px; 
+            color: white; 
+            margin-top: 12px; 
+            backdrop-filter: blur(10px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.3); 
+            animation: slideIn 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55); 
+        }
+        
+        .nav-link-desktop.active { color: var(--accent-primary); }
+        .nav-link-desktop.active::after { content: ''; display: block; width: 100%; height: 2px; background: var(--accent-primary); border-radius: 2px; margin-top: 4px; }
+
+        @keyframes slideIn { from { transform: translateX(-100%); opacity: 0; } to { transform: translateX(0); opacity: 1; } }
+    </style>
+</head>
+<body class="text-right min-h-screen flex flex-col">
+
+    <!-- حاوية التنبيهات -->
+    <div id="toast-container"></div>
+
+    <!-- عارض الصور الاحترافي -->
+    <div id="image-viewer" onclick="this.classList.remove('active')">
+        <img id="full-image" src="" alt="عرض الصورة">
+    </div>
+
+    <!-- شاشة التحميل -->
+    <div id="loader" class="fixed inset-0 bg-[#020617] z-[999] flex flex-col items-center justify-center transition-opacity duration-500">
+        <div class="relative flex items-center justify-center">
+            <div class="absolute animate-ping h-32 w-32 rounded-full bg-blue-500 opacity-20"></div>
+            <div class="bg-blue-600 text-white p-6 rounded-3xl shadow-xl z-10">
+                <i class="fas fa-book-open text-4xl animate-pulse"></i>
+            </div>
+        </div>
+        <h2 class="text-2xl font-black text-white mt-10 tracking-widest animate-pulse">العلم والتنمية تك</h2>
+    </div>
+
+    <!-- الهيدر (Header) - تمت إضافة تأثير Glassmorphism -->
+    <header class="glass-header border-b border-white/5 sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-4 flex flex-col md:flex-row justify-between items-center gap-4">
+            
+            <div class="flex items-center justify-between w-full md:w-auto">
+                <div class="flex items-center gap-2 cursor-pointer" onclick="switchView('learn')">
+                    <div class="bg-gradient-to-br from-blue-500 to-indigo-700 text-white p-2 rounded-xl shadow-lg shadow-blue-500/30">
+                        <i class="fas fa-book-open text-lg"></i>
+                    </div>
+                    <h1 class="text-xl font-extrabold tracking-tight">العلم والتنمية <span class="text-blue-500">تك</span></h1>
+                    <h1 class="text-xl font-extrabold tracking-tight">العلم والتنمية <span class="text-blue-500">تك 2027</span></h1>
+                </div>
+                
+                <!-- أزرار الموبايل -->
+                <div class="flex items-center gap-2 md:hidden">
+                    <div class="bg-amber-500/10 text-amber-500 px-3 py-1.5 rounded-full font-bold text-xs border border-amber-500/20 shadow-inner">
+                        <span id="sidebar-user-points-mobile">0</span> <i class="fas fa-crown text-[10px]"></i>
+                    </div>
+                    <button onclick="toggleSidebar()" class="text-2xl p-2 hover:bg-white/10 rounded-lg transition">
+                    <i class="fas fa-bars-staggered"></i>
+                </button>
+                </div>
+            </div>
+
+            <!-- أزرار التنقل (الديسكتوب) -->
+            <nav class="hidden md:flex items-center gap-8" id="nav-desktop">
+                <button onclick="switchView('learn')" class="nav-link-desktop active text-sm font-bold transition-colors" data-target="learn">التوعية والتعلم</button>
+                <button onclick="switchView('volunteer')" class="nav-link-desktop text-sm font-bold text-slate-blue transition-colors" data-target="volunteer">التطوع</button>
+                <button onclick="switchView('rewards')" class="nav-link-desktop text-sm font-bold text-slate-blue transition-colors" data-target="rewards">الجوائز والهدايا</button>
+                <button onclick="switchView('leaderboard')" class="nav-link-desktop text-sm font-bold text-slate-blue transition-colors" data-target="leaderboard">لوحة الشرف</button>
+            </nav>
+
+            <!-- معلومات المستخدم -->
+            <div class="hidden md:flex items-center gap-4">
+                <div class="flex items-center gap-2 bg-amber-500/10 text-amber-400 px-5 py-2.5 rounded-full font-black border border-amber-500/20 shadow-lg shadow-amber-900/10">
+                    <i class="fas fa-crown text-amber-500"></i>
+                    <span id="user-points">0 نقطة</span>
+                </div>
+
+                <div class="flex items-center">
+                    <div id="user-profile-info" class="hidden text-sm font-bold bg-white/5 px-4 py-2 rounded-xl border border-white/5">
+                        <i class="fas fa-user-circle text-blue-400 ml-1"></i> <span id="display-user-name">...</span>
+                    </div>
+                </div>
+                
+                <button onclick="toggleSidebar()" class="bg-white/5 p-2.5 rounded-xl hover:bg-white/10 transition border border-white/5">
+                    <i class="fas fa-bars-staggered"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- القائمة الجانبية (Sidebar) -->
+    <div id="sidebar-overlay" onclick="toggleSidebar()" class="fixed inset-0 bg-black/60 z-[60] backdrop-blur-sm"></div>
+    <aside id="sidebar" class="fixed top-0 right-0 h-full w-72 z-[70] border-l border-white/5 shadow-2xl flex flex-col p-6">
+        <div class="flex items-center justify-between mb-10">
+            <h2 class="text-xl font-black">القائمة <span class="text-blue-500">السريعة</span></h2>
+            <button onclick="toggleSidebar()" class="text-slate-400 hover:text-white text-xl p-2"><i class="fas fa-times"></i></button>
+        </div>
+
+        <!-- معلومات المستخدم في السايد بار (موبايل) -->
+        <div class="md:hidden bg-white/5 rounded-2xl p-4 mb-8 border border-white/5">
+            <div class="flex items-center gap-3 mb-3">
+                <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-blue-500 to-indigo-600 flex items-center justify-center text-white font-bold shadow-lg"><i class="fas fa-user-astronaut text-xl"></i></div>
+                <div>
+                    <div id="sidebar-user-name" class="font-black text-white text-base">زائر جديد</div>
+                    <div id="user-rank-label" class="text-[10px] text-blue-400 font-bold uppercase tracking-wider">مبتدئ المعرفة</div>
+                </div>
+            </div>
+            <!-- شريط تقدم المستوى -->
+            <div class="mt-4">
+                <div class="flex justify-between text-[10px] mb-1 font-bold">
+                    <span class="text-slate-400">التقدم للمستوى التالي</span>
+                    <span id="level-percentage" class="text-blue-400">0%</span>
+                </div>
+                <div class="w-full bg-white/5 rounded-full h-1.5 border border-white/5 overflow-hidden">
+                    <div id="level-bar-progress" class="bg-gradient-to-r from-blue-600 to-indigo-500 h-full transition-all duration-1000" style="width: 0%"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- روابط القائمة -->
+        <nav class="flex flex-col gap-2 flex-grow">
+            <button onclick="handleSidebarNav('learn')" class="sidebar-link active flex items-center gap-3 p-4 rounded-xl text-slate-300 font-bold transition-all hover:bg-slate-900 group" data-target="learn">
+                <i class="fas fa-book-reader text-blue-500 group-hover:scale-110 transition"></i> التوعية والتعلم
+            </button>
+            <button onclick="handleSidebarNav('volunteer')" class="sidebar-link flex items-center gap-3 p-4 rounded-xl text-slate-300 font-bold transition-all hover:bg-slate-900 group" data-target="volunteer">
+                <i class="fas fa-users text-emerald-500 group-hover:scale-110 transition"></i> التطوع
+            </button>
+            <button onclick="handleSidebarNav('rewards')" class="sidebar-link flex items-center gap-3 p-4 rounded-xl text-slate-300 font-bold transition-all hover:bg-slate-900 group" data-target="rewards">
+                <i class="fas fa-trophy text-amber-500 group-hover:scale-110 transition"></i> الجوائز والهدايا
+            </button>
+            <button onclick="handleSidebarNav('leaderboard')" class="sidebar-link flex items-center gap-3 p-4 rounded-xl text-slate-300 font-bold transition-all hover:bg-slate-900 group" data-target="leaderboard">
+                <i class="fas fa-crown text-yellow-500 group-hover:scale-110 transition"></i> لوحة الشرف
+            </button>
+            <div class="h-px bg-slate-800 my-4"></div>
+            <button onclick="handleSidebarNav('admin')" class="sidebar-link flex items-center gap-3 p-4 rounded-xl text-rose-400 font-bold transition-all hover:bg-rose-500/5 group" data-target="admin">
+                <i class="fas fa-shield-alt text-rose-500"></i> لوحة الإدارة
+            </button>
+        </nav>
+
+        <!-- فوتر القائمة الجانبية -->
+        <div class="mt-auto pt-6 border-t border-slate-800 text-center">
+            <p class="text-[10px] text-slate-500 mb-2 tracking-widest uppercase">تواصل مع الدعم</p>
+            <a href="tel:01158606601" class="text-blue-400 font-black text-lg">01158606601</a>
+        </div>
+    </aside>
+
+    <!-- المحتوى الرئيسي -->
+    <main class="container mx-auto px-4 py-8 max-w-5xl flex-grow">
+        
+        <!-- قسم التعلم -->
+        <section id="view-learn" class="view-section active space-y-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-extrabold text-white mb-4 tracking-tight">منصة <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-indigo-400">المعرفة</span></h2>
+                <h2 class="text-4xl font-extrabold text-white mb-4 tracking-tight">منصة <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-indigo-400">المعرفة 2027</span></h2>
+                <p class="text-slate-400">اقرأ المحاضرات والمنشورات التوعوية واكسب النقاط!</p>
+            </div>
+            <div id="learn-container" class="grid md:grid-cols-2 gap-6">
+                <!-- سيتم ملء هذا القسم من جافاسكريبت -->
+            </div>
+        </section>
+
+        <!-- قسم التطوع -->
+        <section id="view-volunteer" class="view-section space-y-6">
+            <div class="bg-gradient-to-br from-blue-600 via-indigo-700 to-purple-800 text-white rounded-3xl md:rounded-[2rem] p-6 md:p-10 mb-8 text-center shadow-2xl relative overflow-hidden group">
+                <div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/carbon-fibre.png')] opacity-10"></div>
+                <div class="relative z-10 scale-100 group-hover:scale-[1.02] transition-transform duration-500">
+                    <h2 class="text-3xl md:text-4xl font-extrabold mb-4">شارك في التغيير، كن بطلاً!</h2>
+                    <p class="text-blue-100 text-lg mb-6">احصل على نقاط إضافية عند مساهمتك في حملاتنا.</p>
+                    <div class="inline-flex items-center gap-3 bg-white/10 px-4 md:px-6 py-2 md:py-3 rounded-full backdrop-blur-md border border-white/20">
+                        <i class="fas fa-phone text-yellow-300 text-2xl"></i>
+                        <span class="font-bold text-xl tracking-wider">01158606601</span>
+                        <span class="text-sm text-blue-100 mr-2">للدعم والاستفسار</span>
+                    </div>
+                </div>
+            </div>
+            <div id="volunteer-container" class="grid md:grid-cols-2 gap-6">
+                <!-- سيتم ملؤه بواسطة جافاسكريبت -->
+            </div>
+        </section>
+
+        <!-- قسم الجوائز -->
+        <section id="view-rewards" class="view-section">
+            <div class="text-center mb-8 md:mb-10">
+                <h2 class="text-3xl font-extrabold mb-2 tracking-tight"><i class="fas fa-gift text-amber-500 ml-2"></i>الجوائز والهدايا</h2>
+                <p class="text-slate-400">استبدل نقاطك التي جمعتها من التعلم والتطوع بمكافآت رائعة!</p>
+            </div>
+
+            <!-- حاوية التقارير الذهبية للمستخدم -->
+            <div id="approved-rewards-container" class="max-w-2xl mx-auto space-y-4 mb-12">
+                <!-- تظهر هنا الجوائز التي تمت الموافقة عليها -->
+            </div>
+
+            <div id="rewards-container" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- سيتم ملؤه بواسطة جافاسكريبت -->
+            </div>
+        </section>
+
+        <!-- قسم لوحة الإدارة -->
+        <section id="view-admin" class="view-section">
+            <div class="max-w-6xl mx-auto px-2 md:px-0">
+                <!-- رأس لوحة الإدارة -->
+                <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6 md:mb-8">
+                    <div>
+                        <h2 class="text-2xl md:text-4xl font-black tracking-tight mb-1">لوحة <span class="text-blue-500">التحكم</span></h2>
+                        <p class="text-slate-400 text-xs md:text-sm italic">إدارة المحتوى والمتطوعين بذكاء.</p>
+                    </div>
+                    
+                    <!-- تبويبات الإدارة المحدثة -->
+                    <div class="flex p-1 bg-white/5 border border-white/5 rounded-xl backdrop-blur-md">
+                        <button onclick="switchAdminTab('content')" id="tab-btn-content" class="admin-tab-btn active flex-1 md:flex-none flex items-center justify-center gap-2 px-4 md:px-6 py-2 rounded-lg text-xs md:text-sm font-bold transition-all">
+                            <i class="fas fa-pen-nib"></i> <span class="whitespace-nowrap">الناشر</span>
+                        </button>
+                        <button onclick="switchAdminTab('volunteers')" id="tab-btn-volunteers" class="admin-tab-btn flex-1 md:flex-none flex items-center justify-center gap-2 px-4 md:px-6 py-2 rounded-lg text-xs md:text-sm font-bold transition-all text-slate-blue">
+                            <i class="fas fa-user-friends"></i> <span class="whitespace-nowrap">المتطوعين</span>
+                        </button>
+                        <button onclick="switchAdminTab('students')" id="tab-btn-students" class="admin-tab-btn flex-1 md:flex-none flex items-center justify-center gap-2 px-4 md:px-6 py-2 rounded-lg text-xs md:text-sm font-bold transition-all text-slate-blue">
+                            <i class="fas fa-graduation-cap"></i> <span class="whitespace-nowrap">الطلاب</span>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                    
+                    <!-- الجانب العلوي/الأيسر: الإحصائيات (مصغرة في الموبايل) -->
+                    <div class="lg:col-span-4 order-2 lg:order-1 space-y-4">
+                        <div id="admin-stats-bar" class="grid grid-cols-2 lg:grid-cols-1 gap-3">
+                            <div class="glass-card rounded-2xl md:rounded-[2rem] p-4 md:p-6 border-r-2 md:border-r-4 border-blue-500">
+                                <p class="text-slate-500 text-[10px] md:text-xs font-bold mb-1 uppercase">المنشورات</p>
+                                <div class="flex items-baseline gap-2">
+                                    <span id="admin-stat-posts" class="text-xl md:text-4xl font-black">0</span>
+                                </div>
+                            </div>
+                            <div class="glass-card rounded-2xl md:rounded-[2rem] p-4 md:p-6 border-r-2 md:border-r-4 border-emerald-500">
+                                <p class="text-slate-500 text-[10px] md:text-xs font-bold mb-1 uppercase">المتطوعين</p>
+                                <div class="flex items-baseline gap-2">
+                                    <span id="admin-stat-vol" class="text-xl md:text-4xl font-black">0</span>
+                                </div>
+                            </div>
+                            <div class="glass-card rounded-2xl md:rounded-[2rem] p-4 md:p-6 border-r-2 md:border-r-4 border-amber-500 col-span-2 lg:col-span-1">
+                                <p class="text-slate-500 text-[10px] md:text-xs font-bold mb-1 uppercase">إجمالي الأعضاء</p>
+                                <span id="admin-stat-users" class="text-xl md:text-4xl font-black">0</span>
+                            </div>
+                        </div>
+                        
+                        <div class="glass-card rounded-2xl md:rounded-[2rem] p-4 md:p-6 bg-gradient-to-br from-blue-500/5 to-transparent hidden md:block">
+                            <h4 class="text-sm font-bold mb-2 flex items-center gap-2">
+                                <i class="fas fa-info-circle text-blue-400"></i> ملاحظة المسؤول
+                            </h4>
+                            <p class="text-slate-400 text-[11px] leading-relaxed">تأكد من مراجعة طلبات التطوع يومياً لزيادة التفاعل.</p>
+                        </div>
+                    </div>
+
+                    <!-- الجانب الأيمن: أدوات الإدارة والقوائم -->
+                    <div class="lg:col-span-8 order-1 lg:order-2">
+                        <!-- تبويب إضافة محتوى -->
+                        <div id="admin-tab-content" class="bg-white/5 rounded-2xl md:rounded-[2.5rem] shadow-2xl border border-white/5 p-5 md:p-8 backdrop-blur-md">
+                            <div class="flex items-center justify-between mb-6 md:mb-8">
+                                <h3 class="text-lg md:text-2xl font-bold flex items-center gap-2">
+                                    <i class="fas fa-plus-circle text-blue-500"></i> إضافة محتوى جديد
+                                </h3>
+                                <div id="upload-status" class="hidden animate-pulse text-blue-400 text-[10px] md:text-sm font-bold bg-blue-500/10 px-3 py-1 rounded-full">
+                                    <i class="fas fa-sync-alt fa-spin mr-1"></i> جاري النشر...
+                                </div>
+                            </div>
+
+                            <form id="admin-form" class="space-y-4 md:space-y-6">
+                                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6">
+                                    <div class="space-y-1 md:space-y-2">
+                                        <label class="block text-[10px] md:text-sm font-bold text-slate-500 mr-2">تصنيف المحتوى</label>
+                                        <div class="grid grid-cols-2 gap-1 p-1 bg-white/5 rounded-xl border border-white/5">
+                                            <label class="flex items-center justify-center py-2 md:py-3 rounded-lg cursor-pointer transition-all has-[:checked]:bg-blue-600 has-[:checked]:text-white text-slate-blue text-xs md:text-sm font-bold">
+                                                <input type="radio" name="post_type" value="learn" checked class="hidden">
+                                                <span>توعية</span>
+                                            </label>
+                                            <label class="flex items-center justify-center py-2 md:py-3 rounded-lg cursor-pointer transition-all has-[:checked]:bg-blue-600 has-[:checked]:text-white text-slate-blue text-xs md:text-sm font-bold">
+                                                <input type="radio" name="post_type" value="volunteer" class="hidden">
+                                                <span>تطوع</span>
+                                            </label>
+                                        </div>
+                                    </div>
+                                    <div class="space-y-1 md:space-y-2">
+                                        <label class="block text-[10px] md:text-sm font-bold text-slate-500 mr-2">عنوان المنشور</label>
+                                        <input type="text" id="admin-title" class="w-full bg-white/5 border border-white/5 rounded-xl md:rounded-2xl p-3 md:p-4 text-xs md:text-sm focus:ring-2 focus:ring-blue-500 outline-none transition" placeholder="العنوان هنا..." required>
+                                    </div>
+                                </div>
+
+                                <div class="space-y-1 md:space-y-2">
+                                    <label class="block text-[10px] md:text-sm font-bold text-slate-500 mr-2">التفاصيل والوصف</label>
+                                    <textarea id="admin-desc" class="w-full bg-white/5 border border-white/5 rounded-xl md:rounded-2xl p-3 md:p-4 h-24 md:h-32 text-xs md:text-sm focus:ring-2 focus:ring-blue-500 outline-none leading-relaxed" placeholder="اكتب التفاصيل هنا..." required></textarea>
+                                </div>
+
+                                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6">
+                                    <div class="relative group h-32 md:h-40">
+                                        <input type="file" id="admin-image" accept="image/*" class="absolute inset-0 w-full h-full opacity-0 cursor-pointer z-10" onchange="previewSelectedImage(this)">
+                                        <div class="h-full border-2 border-dashed border-white/10 rounded-xl md:rounded-2xl flex flex-col items-center justify-center gap-1 group-hover:border-blue-500 bg-white/5">
+                                            <i class="fas fa-cloud-upload-alt text-2xl md:text-3xl text-slate-500"></i>
+                                            <span id="file-name-display" class="text-slate-400 text-[10px] md:text-xs font-bold">إرفاق صورة</span>
+                                        </div>
+                                    </div>
+                                    <div id="image-preview-container" class="hidden h-32 md:h-40 rounded-xl md:rounded-2xl overflow-hidden border border-slate-700 relative group">
+                                        <img id="img-preview" src="" class="w-full h-full object-cover">
+                                        <button onclick="clearImageSelection()" class="absolute top-2 right-2 bg-rose-600/80 backdrop-blur-md text-white w-8 h-8 rounded-lg flex items-center justify-center shadow-lg hover:bg-rose-600 transition">
+                                            <i class="fas fa-times"></i>
+                                        </button>
+                                    </div>
+                                </div>
+
+                                <button type="submit" id="admin-submit-btn" class="w-full bg-gradient-to-r from-blue-600 to-blue-500 text-white font-black py-4 md:py-5 rounded-xl md:rounded-2xl text-sm md:text-base hover:shadow-lg transition-all active:scale-[0.98] flex items-center justify-center gap-2">
+                                    <i class="fas fa-paper-plane"></i> نشر الآن
+                                </button>
+                            </form>
+
+                            <!-- قسم إدارة المنشورات الحالية المحدث -->
+                            <div class="mt-10 md:mt-12">
+                                <h3 class="text-base md:text-xl font-bold mb-4 md:mb-6 flex items-center gap-2 border-r-2 border-blue-500 pr-3">
+                                    <i class="fas fa-stream text-blue-500"></i> إدارة الأرشيف
+                                </h3>
+                                <div id="admin-posts-list" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                                    <!-- سيتم ملؤه بواسطة جافاسكريبت -->
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- تبويب قائمة المتطوعين المحدث -->
+                        <div id="admin-tab-volunteers" class="hidden space-y-6">
+                            <div class="bg-white/5 rounded-2xl md:rounded-[2.5rem] border border-white/5 p-5 md:p-8 backdrop-blur-md">
+                                <h3 class="text-lg md:text-2xl font-bold mb-6 md:mb-8 flex items-center gap-2 border-r-2 border-emerald-500 pr-3">
+                                    <i class="fas fa-clipboard-list text-emerald-500"></i> طلبات التطوع
+                                </h3>
+                                <div id="admin-volunteers-list" class="space-y-4">
+                                    <!-- سيتم ملؤه بواسطة جافاسكريبت -->
+                                    <p class="text-slate-500 text-center py-20 italic">جاري جلب الطلبات...</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- تبويب قائمة الطلاب ومنح النقاط -->
+                <div id="admin-tab-students" class="hidden space-y-6">
+                    <div class="bg-white/5 rounded-2xl md:rounded-[2.5rem] border border-white/5 p-5 md:p-8 backdrop-blur-md">
+                        <h3 class="text-lg md:text-xl font-bold mb-6 flex items-center gap-2 border-r-2 border-blue-500 pr-3">
+                            <i class="fas fa-graduation-cap text-blue-500"></i> إدارة نقاط الطلاب
+                        </h3>
+                        <div class="mb-6">
+                            <input type="text" id="student-search" oninput="filterAdminStudents()" class="w-full bg-white/5 border border-white/10 rounded-xl p-3 text-sm focus:ring-2 focus:ring-blue-500 outline-none transition" placeholder="بحث بالاسم أو الرقم...">
+                        </div>
+                        <div id="admin-students-list" class="space-y-3">
+                            <!-- سيتم ملؤه بواسطة جافاسكريبت -->
+                            <p class="text-slate-500 text-center py-10">جاري تحميل الطلاب...</p>
+                        </div>
+                    </div>
+
+                    <!-- قسم طلبات الاستبدال -->
+                    <div class="bg-white/5 rounded-2xl md:rounded-[2.5rem] border border-white/5 p-5 md:p-8 backdrop-blur-md mt-8">
+                        <h3 class="text-lg md:text-xl font-bold mb-6 flex items-center gap-2 border-r-2 border-amber-500 pr-3 text-amber-500">
+                            <i class="fas fa-exchange-alt"></i> طلبات استبدال الجوائز
+                        </h3>
+                        <div id="admin-redemptions-list" class="space-y-4">
+                            <p class="text-slate-500 text-center py-10 italic">لا توجد طلبات استبدال معلقة.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم لوحة الشرف -->
+        <section id="view-leaderboard" class="view-section">
+            <div class="max-w-3xl mx-auto">
+                <div class="text-center mb-10">
+                    <div class="inline-block bg-amber-500/10 p-4 rounded-full mb-4">
+                        <i class="fas fa-award text-amber-500 text-3xl md:text-4xl"></i>
+                    </div>
+                    <h2 class="text-2xl md:text-3xl font-bold mb-2">لوحة الشرف</h2>
+                    <p class="text-slate-400">أكثر المستخدمين تفاعلاً وحصولاً على النقاط</p>
+                </div>
+                <div id="leaderboard-container" class="bg-white/5 rounded-3xl shadow-xl border border-white/5 overflow-hidden">
+                    <!-- سيتم ملؤه بواسطة جافاسكريبت -->
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- نافذة التسجيل البسيط -->
+    <div id="register-modal" class="fixed inset-0 bg-black/90 hidden flex items-center justify-center p-4 z-[200] backdrop-blur-md">
+        <div class="bg-white/5 border border-white/10 rounded-[2rem] md:rounded-[2.5rem] p-6 md:p-10 max-w-md w-full shadow-2xl backdrop-blur-xl">
+            <div class="text-center mb-6 md:mb-8">
+                <div class="bg-blue-600/10 w-16 h-16 rounded-2xl flex items-center justify-center mx-auto mb-4">
+                    <i class="fas fa-user-plus text-blue-500 text-2xl"></i>
+                </div>
+                <h3 class="text-2xl font-black">تسجيل سريع</h3>
+                <p class="text-slate-400 text-sm mt-2">أدخل بياناتك لمرة واحدة لبدء جمع النقاط</p>
+            </div>
+            <input type="text" id="reg-name" class="w-full border border-white/10 bg-white/5 text-white rounded-xl p-4 mb-4 outline-none focus:ring-2 focus:ring-blue-500 transition" placeholder="الاسم الكامل">
+            <input type="tel" id="reg-phone" class="w-full border border-white/10 bg-white/5 text-white rounded-xl p-4 mb-6 outline-none focus:ring-2 focus:ring-blue-500 transition text-left" placeholder="رقم الهاتف">
+            <button onclick="registerUser()" class="w-full bg-blue-600 text-white py-4 rounded-xl font-bold hover:bg-blue-700 shadow-lg shadow-blue-600/20 transition-all active:scale-95">بدء الاستخدام</button>
+        </div>
+    </div>
+
+    <!-- نافذة التطوع المنبثقة (Modal) -->
+    <div id="volunteer-modal" class="fixed inset-0 bg-black/80 hidden flex items-center justify-center p-4 z-[100] backdrop-blur-sm">
+        <div class="bg-white/5 border border-white/10 rounded-3xl p-6 md:p-8 max-w-md w-full shadow-2xl backdrop-blur-xl">
+            <h3 id="modal-camp-title" class="text-xl md:text-2xl font-bold mb-4"></h3>
+            <p class="text-slate-400 mb-6 text-sm">اكتب لنا كيف تود المساعدة وما هي مهاراتك أو ما تحتاجه للانضمام.</p>
+            <textarea id="modal-msg" class="w-full border border-white/10 bg-white/5 text-white rounded-xl p-4 h-32 focus:ring-2 focus:ring-blue-500 outline-none mb-6 transition" placeholder="أريد التطوع في..."></textarea>
+            <div class="flex gap-3">
+                <button onclick="submitVolunteerRequest()" class="flex-1 bg-blue-600 text-white py-3 rounded-xl font-bold hover:bg-blue-700 shadow-lg shadow-blue-600/20 transition">إرسال الطلب</button>
+                <button onclick="closeVolunteerModal()" class="flex-1 bg-white/10 text-slate-300 py-3 rounded-xl font-bold hover:bg-white/20 transition">إلغاء</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- الفوتر -->
+    <footer class="py-8 mt-12 border-t border-white/5">
+        <div class="container mx-auto px-4 text-center text-slate-500 text-sm">
+            <p>جميع الحقوق محفوظة &copy; 2026 منصة العلم والتنمية تك</p>
+            <div class="flex items-center justify-center gap-2 mt-3 text-xs">
+                <i class="fas fa-headset text-blue-500"></i> <span>دعم المنصة: 01158606601</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Firebase و JavaScript (Module) -->
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/12.14.0/firebase-app.js";
+        import { getAuth, onAuthStateChanged, signInWithPopup, GoogleAuthProvider, signInAnonymously, signOut, signInWithCustomToken } from "https://www.gstatic.com/firebasejs/12.14.0/firebase-auth.js";
+        import { getDatabase, ref, push, onValue, set, update, get, child, remove, increment } from "https://www.gstatic.com/firebasejs/12.14.0/firebase-database.js";
+        import { getAnalytics } from "https://www.gstatic.com/firebasejs/12.14.0/firebase-analytics.js";
+
+        // ==========================================
+        // 1. الإعدادات والتهيئة
+        // ==========================================
+        
+        // استعادة حالة الإدارة من الجلسة لمنع الحذف عند إعادة التشغيل
+        let isAdminAuthenticated = localStorage.getItem('isAdminAuthenticated') === 'true';
+        
+        // استخدام بياناتك للفايربيز كإعداد افتراضي
+        const userFirebaseConfig = {
+            apiKey: "AIzaSyApSAdmNjLU0RcI71B40m4DuQ3WkusHdOE",
+            authDomain: "science-and-development-11a41.firebaseapp.com",
+            databaseURL: "https://science-and-development-11a41-default-rtdb.firebaseio.com",
+            projectId: "science-and-development-11a41",
+            storageBucket: "science-and-development-11a41.firebasestorage.app",
+            messagingSenderId: "177803082100",
+            appId: "1:177803082100:web:680b29d6aff46c01d29421",
+            measurementId: "G-6EV07T8CVE"
+        };
+        
+        const firebaseConfig = typeof __firebase_config !== 'undefined' ? JSON.parse(__firebase_config) : userFirebaseConfig;
+        const app = initializeApp(firebaseConfig);
+        let analytics;
+        try {
+            analytics = getAnalytics(app);
+        } catch (e) {
+            // تجاهل التحذيرات في البيئة المحلية
+        }
+        
+        const auth = getAuth(app);
+        const db = getDatabase(app);
+        
+        const appId = 'science-dev-app'; // توحيد المعرف لضمان المزامنة بين جميع الأجهزة
+        const imgbbAPIKey = 'bf5f0cca2bb14e21560bea65c5e2c70b'; // يفضل استخدام مفتاحك الخاص
+
+        // المتغيرات العامة
+        let currentUser = null;
+        
+        // وظيفة عرض الصور بملء الشاشة
+        window.openImage = (url) => {
+            document.getElementById('full-image').src = url;
+            document.getElementById('image-viewer').classList.add('active');
+        };
+
+        let userData = { points: 0, name: '', phone: '' };
+        let selectedCampaignId = null;
+        let selectedCampaignTitle = '';
+        let allUsersCache = []; // لتخزين الطلاب من أجل البحث السريع
+        let localUserId = localStorage.getItem('science_tech_user_id');
+
+        // دالة إخفاء شاشة التحميل باحترافية
+        const hideLoader = () => {
+            const loader = document.getElementById('loader');
+            if (loader && loader.style.display !== 'none') {
+                loader.style.opacity = '0';
+                setTimeout(() => loader.style.display = 'none', 300);
+            }
+        };
+
+        // مؤقت أمان: إخفاء الشاشة بعد 8 ثوانٍ مهما حدث لضمان عدم تجمد الصفحة
+        setTimeout(hideLoader, 8000);
+
+        // ==========================================
+        // 2. نظام المصادقة والمستخدمين
+        // ==========================================
+        async function initAuth() {
+            try {
+                if (typeof __initial_auth_token !== 'undefined' && __initial_auth_token) {
+                    await signInWithCustomToken(auth, __initial_auth_token);
+                } else if (!auth.currentUser) {
+                    await signInAnonymously(auth);
+                }
+            } catch (error) {
+                console.error("Auth Init Error:", error);
+                hideLoader();
+            }
+        }
+        initAuth();
+
+        // دالة لعرض التنبيهات بدلاً من alert
+        window.showToast = (msg, type = 'success') => {
+            const container = document.getElementById('toast-container');
+            const toast = document.createElement('div');
+            toast.className = `toast ${type === 'success' ? 'bg-emerald-600' : 'bg-rose-600'} font-bold shadow-2xl transition-all`;
+            toast.innerHTML = `<div class="flex items-center gap-2"><i class="fas ${type === 'success' ? 'fa-check-circle' : 'fa-exclamation-triangle'}"></i> ${msg}</div>`;
+            container.appendChild(toast);
+            setTimeout(() => toast.remove(), 4000);
+        };
+
+        onAuthStateChanged(auth, async (user) => {
+            try {
+                currentUser = user;
+                fetchData(); 
+                
+                if (localUserId) {
+                    // إذا كان المستخدم مسجلاً مسبقاً في هذا المتصفح
+                    const userRef = ref(db, `artifacts/${appId}/public/data/users/${localUserId}`);
+                    const snapshot = await get(userRef);
+                    if (snapshot.exists()) {
+                        userData = snapshot.val();
+                        updateUIForUser();
+                    }
+                } else {
+                    // إذا كان مستخدماً جديداً، أظهر نافذة التسجيل بعد قليل
+                    setTimeout(() => {
+                        document.getElementById('register-modal').classList.remove('hidden');
+                    }, 1000);
+                }
+            } catch (error) {
+                console.error("Auth State Error:", error);
+            } finally {
+                hideLoader();
+            }
+        });
+
+        window.registerUser = async () => {
+            const name = document.getElementById('reg-name').value.trim();
+            const phone = document.getElementById('reg-phone').value.trim();
+
+            if (!name || !phone) {
+                showToast("يرجى إكمال البيانات", "error");
+                return;
+            }
+
+            // إنشاء معرف فريد يعتمد على الوقت ورقم الهاتف (لتبسيط الأمر)
+            const newUserId = 'user_' + Date.now();
+            
+            try {
+                const userRef = ref(db, `artifacts/${appId}/public/data/users/${newUserId}`);
+                const newUser = {
+                    name: name,
+                    phone: phone,
+                    points: 0,
+                    createdAt: Date.now()
+                };
+                
+                await set(userRef, newUser);
+                localStorage.setItem('science_tech_user_id', newUserId);
+                localUserId = newUserId;
+                userData = newUser;
+                
+                document.getElementById('register-modal').classList.add('hidden');
+                updateUIForUser();
+                showToast(`مرحباً بك يا ${name}!`, "success");
+            } catch (error) {
+                console.error("Registration Error:", error);
+                showToast("حدث خطأ أثناء التسجيل", "error");
+            }
+        };
+
+        // ==========================================
+        // وظائف القائمة الجانبية (Sidebar)
+        // ==========================================
+        window.toggleSidebar = () => {
+            const sidebar = document.getElementById('sidebar');
+            const overlay = document.getElementById('sidebar-overlay');
+            const isOpen = sidebar.classList.contains('open');
+            
+            if (isOpen) {
+                sidebar.classList.remove('open');
+                overlay.classList.remove('open');
+            } else {
+                sidebar.classList.add('open');
+                overlay.classList.add('open');
+            }
+        };
+
+        // ==========================================
+        // نظام تبديل الوضع (Dark/Light)
+        // ==========================================
+        window.toggleTheme = () => {
+            const body = document.body;
+            const themeText = document.getElementById('theme-text');
+            const isLight = body.classList.toggle('light-mode');
+            
+            localStorage.setItem('science_tech_theme', isLight ? 'light' : 'dark');
+            
+            if (isLight) {
+                themeText.innerText = "الوضع النهاري";
+                showToast("تم تفعيل الوضع النهاري", "success");
+            } else {
+                themeText.innerText = "الوضع الليلي";
+                showToast("تم تفعيل الوضع الليلي", "success");
+            }
+        };
+
+        // استعادة الوضع المحفوظ
+        if (localStorage.getItem('science_tech_theme') === 'light') {
+            document.body.classList.add('light-mode');
+            document.getElementById('theme-text').innerText = "الوضع النهاري";
+        }
+
+        window.handleSidebarNav = (viewId) => {
+            switchView(viewId);
+            toggleSidebar(); // إغلاق القائمة بعد الاختيار
+        };
+
+        // وظيفة لحساب الرتبة والمستوى بناءً على النقاط
+        function calculateUserRank(points) {
+            let rank = "مبتدئ المعرفة";
+            let color = "text-blue-400";
+            let nextLevelAt = 100;
+            
+            if (points >= 500) { rank = "بروفيسور المنصة"; color = "text-amber-500"; nextLevelAt = 1000; }
+            else if (points >= 200) { rank = "خبير العلم"; color = "text-indigo-400"; nextLevelAt = 500; }
+            else if (points >= 100) { rank = "باحث نشط"; color = "text-emerald-400"; nextLevelAt = 200; }
+            
+            const percentage = Math.min((points / nextLevelAt) * 100, 100);
+            
+            return { rank, color, percentage };
+        }
+
+        function updateUIForUser() {
+            const rankData = calculateUserRank(userData.points || 0);
+            const ptsText = `${userData.points || 0} نقطة`;
+            document.getElementById('user-points').innerText = ptsText;
+            
+            // تحديث السايد بار أيضاً
+            if (document.getElementById('sidebar-user-points') && userData) { // تأكد من وجود userData
+                document.getElementById('sidebar-user-points').innerText = userData.points || 0;
+                document.getElementById('sidebar-user-points-mobile').innerText = userData.points || 0;
+            }
+            
+            if (document.getElementById('level-bar-progress')) {
+                document.getElementById('level-bar-progress').style.width = rankData.percentage + '%';
+                document.getElementById('level-percentage').innerText = Math.round(rankData.percentage) + '%';
+            }
+
+            if (document.getElementById('user-rank-label') && userData) { // تأكد من وجود userData
+                document.getElementById('user-rank-label').innerText = rankData.rank;
+            }
+
+            if (localUserId && userData.name) {
+                document.getElementById('user-profile-info').classList.remove('hidden');
+                document.getElementById('display-user-name').innerText = userData.name;
+                if (document.getElementById('sidebar-user-name')) {
+                    document.getElementById('sidebar-user-name').innerText = userData.name;
+                }
+            }
+        }
+
+        // ==========================================
+        // 3. نظام النقاط
+        // ==========================================
+        window.addPoints = async (pointsToAdd) => {
+            if (!localUserId) {
+                document.getElementById('register-modal').classList.remove('hidden');
+                return;
+            }
+            userData.points += pointsToAdd;
+            updateUIForUser();
+            // تحديث قائمة الطلاب في لوحة الإدارة فوراً
+            const userToUpdate = allUsersCache.find(u => u.id === localUserId);
+            if (userToUpdate) userToUpdate.points = userData.points;
+            renderAdminStudentsManagement(allUsersCache); // إعادة عرض القائمة
+            const userRef = ref(db, `artifacts/${appId}/public/data/users/${localUserId}`);
+            await update(userRef, { points: userData.points });
+        };
+
+        window.deductPoints = async (pointsToDeduct) => {
+            if (!localUserId) {
+                document.getElementById('register-modal').classList.remove('hidden');
+                return;
+            }
+            if (userData.points < pointsToDeduct) {
+                showToast("للأسف، نقاطك الحالية لا تكفي!", "error");
+                return;
+            }
+
+            if (!confirm(`هل أنت متأكد من استبدال ${pointsToDeduct} نقطة مقابل هذه الجائزة؟`)) return;
+
+            try {
+                // 1. خصم النقاط فوراً
+                const userRef = ref(db, `artifacts/${appId}/public/data/users/${localUserId}`);
+                await update(userRef, { points: userData.points - pointsToDeduct });
+
+                // 2. إنشاء طلب استبدال للمسؤول
+                const redRef = ref(db, `artifacts/${appId}/public/data/redemptions`);
+                const prize = rewards.find(r => r.points === pointsToDeduct);
+                await push(redRef, {
+                    userId: localUserId,
+                    userName: userData.name,
+                    userPhone: userData.phone,
+                    prizeTitle: prize ? prize.title : 'جائزة خاصة',
+                    pointsSpent: pointsToDeduct,
+                    status: 'pending',
+                    createdAt: Date.now()
+                });
+
+                showToast("تم إرسال طلب الاستبدال للمسؤول! سيتم الرد عليك قريباً.", "success");
+            } catch (e) {
+                showToast("حدث خطأ أثناء الطلب", "error");
+            }
+        };
+
+        // ==========================================
+        // 4. جلب وعرض البيانات (المنشورات والترتيب)
+        // ==========================================
+        function fetchData() {
+            // جلب المنشورات (تعلم وتطوع)
+            const postsRef = ref(db, `artifacts/${appId}/public/data/posts`);
+            onValue(postsRef, (snapshot) => {
+                const data = snapshot.val();
+                const posts = data ? Object.keys(data).map(key => ({ id: key, ...data[key] })) : [];
+                // ترتيب المنشورات يدوياً من الأحدث للأقدم
+                posts.sort((a, b) => b.createdAt - a.createdAt);
+                
+                renderLearnPosts(posts.filter(p => p.type === 'learn'));
+                renderVolunteerPosts(posts.filter(p => p.type === 'volunteer'));
+                renderAdminPostsManagement(posts);
+                if(document.getElementById('admin-stat-posts')) document.getElementById('admin-stat-posts').innerText = posts.length;
+            }, (error) => { console.error("Database Error:", error); });
+
+            // جلب عدد المتطوعين للإحصائيات
+            const volRef = ref(db, `artifacts/${appId}/public/data/volunteers`);
+            onValue(volRef, (snapshot) => {
+                if(document.getElementById('admin-stat-vol')) {
+                    const data = snapshot.val();
+                    document.getElementById('admin-stat-vol').innerText = data ? Object.keys(data).length : 0;
+                }
+            });
+
+            // جلب المستخدمين (لوحة الشرف)
+            const usersRef = ref(db, `artifacts/${appId}/public/data/users`);
+            onValue(usersRef, (snapshot) => {
+                const data = snapshot.val();
+                const users = data ? Object.keys(data).map(key => ({ id: key, ...data[key] })) : [];
+                users.sort((a, b) => (b.points || 0) - (a.points || 0));
+                
+                // تحديث البيانات المحلية للمستخدم الحالي فور تغييرها في قاعدة البيانات
+                if (localUserId && data && data[localUserId]) {
+                    userData = { ...data[localUserId] };
+                }
+
+                allUsersCache = users; // تحديث الكاش للبحث
+                renderLeaderboard(users.slice(0, 10)); // عرض أفضل 10
+                renderAdminStudentsManagement(users); // تحديث قائمة الطلاب في لوحة الإدارة
+                if(document.getElementById('admin-stat-users')) document.getElementById('admin-stat-users').innerText = users.length;
+                updateUIForUser(); // تأكيد المزامنة مع النقاط في الهيدر
+            }, (error) => console.error(error));
+
+            // جلب طلبات الاستبدال
+            const redRef = ref(db, `artifacts/${appId}/public/data/redemptions`);
+            onValue(redRef, (snapshot) => {
+                const data = snapshot.val();
+                const redemptions = data ? Object.keys(data).map(key => ({ id: key, ...data[key] })) : [];
+                renderAdminRedemptions(redemptions);
+                renderUserRedemptionReports(redemptions);
+            });
+        }
+
+        function renderLearnPosts(posts) {
+            const formatPostDate = (ts) => {
+                if (!ts) return '';
+                const options = { day: 'numeric', month: 'long', year: 'numeric', hour: '2-digit', minute: '2-digit' };
+                return new Date(ts).toLocaleString('ar-EG', options);
+            };
+
+            const container = document.getElementById('learn-container');
+            if (posts.length === 0) {
+                container.innerHTML = '<p class="text-slate-500 text-center col-span-2">لا توجد منشورات توعوية حالياً.</p>';
+                return;
+            }
+            container.innerHTML = posts.map(post => `
+                <div class="glass-card rounded-[2rem] overflow-hidden group">
+                    ${post.imageUrl ? `<img src="${post.imageUrl}" alt="${post.title}" class="w-full h-48 md:h-56 object-cover transform group-hover:scale-105 transition-transform duration-500 cursor-zoom-in" onclick="openImage('${post.imageUrl}')">` : ''}
+                    <div class="p-8">
+                        <div class="flex items-center gap-2 text-[10px] text-slate-500 mb-3 font-bold border-b border-white/5 pb-2">
+                            <i class="far fa-clock text-blue-500"></i> <span>${formatPostDate(post.createdAt)}</span>
+                        </div>
+                        <h3 class="text-xl md:text-2xl font-black mb-4 group-hover:text-blue-500 transition-colors">${post.title}</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed whitespace-pre-wrap line-clamp-4 group-hover:line-clamp-none transition-all">${post.description}</p>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function renderVolunteerPosts(posts) {
+            const formatPostDate = (ts) => {
+                if (!ts) return '';
+                const options = { day: 'numeric', month: 'long', year: 'numeric', hour: '2-digit', minute: '2-digit' };
+                return new Date(ts).toLocaleString('ar-EG', options);
+            };
+
+            const container = document.getElementById('volunteer-container');
+            if (posts.length === 0) {
+                container.innerHTML = '<p class="text-slate-500 text-center col-span-2">لا توجد حملات تطوعية حالياً.</p>';
+                return;
+            }
+            container.innerHTML = posts.map(post => `
+                <div class="glass-card rounded-[2rem] p-8 flex flex-col justify-between">
+                    <div class="flex items-center gap-2 text-[10px] text-slate-500 mb-4 font-bold border-b border-white/5 pb-2">
+                        <i class="far fa-clock text-blue-500"></i> <span>${formatPostDate(post.createdAt)}</span>
+                    </div>
+                    <div class="w-full">
+                        ${post.imageUrl ? `<img src="${post.imageUrl}" alt="${post.title}" class="w-full h-40 md:h-48 object-cover rounded-2xl mb-4 cursor-zoom-in" onclick="openImage('${post.imageUrl}')">` : ''}
+                        <h3 class="text-xl md:text-2xl font-bold mb-3">${post.title}</h3>
+                        <p class="text-slate-400 mb-6 leading-relaxed whitespace-pre-wrap">${post.description}</p>
+                    </div>
+                    <button onclick="openVolunteerModal('${post.id}', '${post.title.replace(/'/g, "\\'")}')" class="w-full bg-gradient-to-r from-blue-600 to-indigo-600 text-white font-extrabold py-4 rounded-xl hover:shadow-lg hover:shadow-blue-500/20 transition-all active:scale-95">
+                        طلب انضمام للمبادرة
+                    </button>
+                </div>
+            `).join('');
+        }
+
+        function renderLeaderboard(users) {
+            const container = document.getElementById('leaderboard-container');
+            if (users.length === 0) {
+                container.innerHTML = '<div class="p-8 text-center text-slate-500">لا يوجد مستخدمين بعد.</div>';
+                return;
+            }
+            container.innerHTML = users.map((u, index) => {
+                let bgClass = 'hover:bg-white/5', numClass = 'bg-slate-800 text-slate-400', crown = '';
+                if (index === 0) { bgClass = 'bg-amber-500/10 hover:bg-amber-500/20'; numClass = 'bg-amber-500 text-white shadow-lg shadow-amber-500/40'; crown = '<i class="fas fa-crown text-amber-500 mr-2"></i>'; }
+                else if (index === 1) { bgClass = 'bg-slate-400/10 hover:bg-slate-400/20'; numClass = 'bg-slate-400 text-white'; }
+                else if (index === 2) { bgClass = 'bg-orange-500/10 hover:bg-orange-500/20'; numClass = 'bg-orange-500 text-white'; }
+                
+                return `
+                <div class="flex items-center justify-between p-5 border-b border-white/5 last:border-0 transition-colors ${bgClass}">
+                    <div class="flex items-center gap-4">
+                        <div class="w-10 h-10 md:w-12 md:h-12 rounded-2xl flex items-center justify-center font-black text-sm md:text-lg ${numClass}">${index + 1}</div>
+                        <div>
+                            <h4 class="font-bold text-base md:text-lg">${u.name} ${crown}</h4>
+                            <p class="text-[10px] md:text-xs text-slate-500">${u.phone || 'بدون رقم'}</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-1 bg-amber-500/10 px-3 py-1 rounded-full text-amber-500 font-bold text-xs md:text-sm">
+                        <i class="fas fa-star text-sm"></i> ${u.points || 0}
+                    </div>
+                </div>
+            `;
+            }).join('');
+        }
+        
+        // ==========================================
+        // 5. الجوائز والهدايا (بيانات ثابتة)
+        // ==========================================
+        const rewards = [
+            { id: 1, title: 'مباراة كرة قدم', desc: 'في الملعب الخاص بالشباب والرياضة لمدة ساعة', points: 45, icon: 'fa-futbol', color: 'bg-emerald-500/10 text-emerald-500' },
+            { id: 2, title: 'رحلة ترفيهية مدعمة', desc: 'رحلة شاملة الانتقالات والأنشطة الترفيهية', points: 80, icon: 'fa-bus', color: 'bg-blue-500/10 text-blue-500' },
+            { id: 3, title: 'كرة ميكس أصلية', desc: 'استلم كرة قدم احترافية أصلية', points: 90, icon: 'fa-trophy', color: 'bg-amber-500/10 text-amber-500' },
+            { id: 4, title: 'تيشيرت الفريق', desc: 'تيشيرت رياضي عالي الجودة', points: 60, icon: 'fa-tshirt', color: 'bg-rose-500/10 text-rose-500' },
+        ];
+
+        document.getElementById('rewards-container').innerHTML = rewards.map(r => `
+            <div class="glass-card rounded-[2.5rem] p-8 flex flex-col items-center text-center">
+                <div class="w-20 h-20 md:w-24 md:h-24 rounded-3xl flex items-center justify-center text-4xl md:text-5xl mb-6 ${r.color} shadow-inner">
+                    <i class="fas ${r.icon}"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-2">${r.title}</h3>
+                <p class="text-slate-400 text-sm mb-6 flex-grow">${r.desc}</p>
+                <div class="w-full flex items-center justify-between border-t border-slate-800 pt-4">
+                    <span class="font-bold text-amber-500 flex items-center gap-1">
+                        <i class="fas fa-star text-sm"></i> ${r.points}
+                    </span>
+                    <button onclick="deductPoints(${r.points})" class="bg-blue-600/10 hover:bg-blue-600 text-blue-500 hover:text-white px-4 md:px-5 py-2 md:py-2.5 rounded-xl text-xs md:text-sm font-bold transition-all border border-blue-600/10">
+                        استبدال الآن
+                    </button>
+                </div>
+            </div>
+        `).join('');
+
+        // ==========================================
+        // 6. لوحة الإدارة (نشر بوستات مع ImgBB)
+        // ==========================================
+        window.switchAdminTab = (tab) => {
+            document.getElementById('admin-tab-content').classList.toggle('hidden', tab !== 'content');
+            document.getElementById('admin-tab-volunteers').classList.toggle('hidden', tab !== 'volunteers');
+            document.getElementById('admin-tab-students').classList.toggle('hidden', tab !== 'students');
+            document.getElementById('tab-btn-content').classList.toggle('active', tab === 'content');
+            document.getElementById('tab-btn-volunteers').classList.toggle('active', tab === 'volunteers');
+            document.getElementById('tab-btn-students').classList.toggle('active', tab === 'students');
+        };
+
+        window.previewSelectedImage = (input) => {
+            const previewContainer = document.getElementById('image-preview-container');
+            const imgPreview = document.getElementById('img-preview');
+            const fileDisplay = document.getElementById('file-name-display');
+
+            if (input.files && input.files[0]) {
+                const reader = new FileReader();
+                reader.onload = function(e) {
+                    imgPreview.src = e.target.result;
+                    previewContainer.classList.remove('hidden');
+                    fileDisplay.innerText = input.files[0].name;
+                }
+                reader.readAsDataURL(input.files[0]);
+            }
+        };
+
+        window.clearImageSelection = () => {
+            document.getElementById('admin-image').value = "";
+            document.getElementById('image-preview-container').classList.add('hidden');
+            document.getElementById('file-name-display').innerText = "اضغط لاختيار صورة";
+        };
+
+        // جلب وعرض المتطوعين للمسؤول
+        const fetchVolunteersForAdmin = () => {
+            const volRef = ref(db, `artifacts/${appId}/public/data/volunteers`);
+            onValue(volRef, (snapshot) => {
+                const data = snapshot.val();
+                const list = data ? Object.keys(data).map(key => ({ id: key, ...data[key] })) : [];
+                list.sort((a, b) => b.createdAt - a.createdAt);
+                
+                const container = document.getElementById('admin-volunteers-list');
+                if(list.length === 0) {
+                    container.innerHTML = `<p class="text-slate-500 text-center py-10">لا يوجد طلبات تطوع حالياً.</p>`;
+                    return;
+                }
+                
+                container.innerHTML = list.map(v => `
+                    <div class="bg-white/5 p-4 md:p-6 rounded-2xl border border-white/5 flex flex-col md:flex-row justify-between items-start md:items-center gap-4 hover:border-blue-500/30 transition">
+                        <div class="flex-grow">
+                            <div class="flex items-center gap-2 mb-1">
+                                <span class="font-bold text-base md:text-lg">${v.userName}</span>
+                                <span class="bg-blue-600/20 text-blue-400 text-[10px] px-2 py-0.5 rounded-full border border-blue-500/20">${v.campaignTitle}</span>
+                            </div>
+                            <p class="text-slate-400 text-sm mb-3 italic"><i class="fas fa-quote-right ml-2 text-blue-500/50"></i>${v.message}</p>
+                            <div class="text-[9px] md:text-[10px] text-slate-500 font-medium"><i class="far fa-clock ml-1"></i> ${new Date(v.createdAt).toLocaleString('ar-EG')}</div>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <a href="tel:${v.userPhone}" class="flex items-center gap-2 bg-emerald-600/10 text-emerald-500 hover:bg-emerald-600 hover:text-white px-4 py-2.5 rounded-xl font-bold transition-all border border-emerald-500/20 active:scale-95" title="اتصال">
+                                <i class="fas fa-phone-alt"></i>
+                            </a>
+                            <button onclick="deleteVolunteerRequest('${v.id}')" class="bg-rose-500/10 hover:bg-rose-600 text-rose-500 hover:text-white w-12 h-12 rounded-xl flex items-center justify-center transition-all border border-rose-500/20 active:scale-90" title="حذف الطلب">
+                                <i class="fas fa-trash-alt"></i>
+                            </button>
+                        </div>
+                    </div>
+                `).join('');
+            });
+        };
+        fetchVolunteersForAdmin();
+
+        // إدارة الطلاب ومنح النقاط
+        function renderAdminStudentsManagement(users) {
+            const list = document.getElementById('admin-students-list');
+            if(!list) return;
+            
+            if(users.length === 0) {
+                list.innerHTML = `<p class="text-slate-500 text-center py-6">لا يوجد طلاب مطابقين للبحث.</p>`;
+                return;
+            }
+            
+            list.innerHTML = users.map(u => `
+                <div class="bg-white/5 border border-white/5 p-3 md:p-4 rounded-xl md:rounded-2xl flex flex-col md:flex-row justify-between items-center gap-3 md:gap-4 hover:bg-white/10 transition-all">
+                    <div class="flex items-center gap-3 w-full md:w-auto">
+                        <div class="w-10 h-10 rounded-lg bg-blue-500/10 flex items-center justify-center text-blue-500 shrink-0"><i class="fas fa-graduation-cap"></i></div>
+                        <div class="truncate">
+                            <p class="text-white font-bold text-xs md:text-sm truncate">${u.name}</p>
+                            <p class="text-slate-500 text-[9px] md:text-[10px]"><i class="fas fa-star text-amber-500/50"></i> ${u.points || 0} نقطة | ${u.phone || 'بدون رقم'}</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-2 w-full md:w-auto shrink-0 bg-black/20 p-1 rounded-xl">
+                        <input type="number" id="pts-input-${u.id}" class="flex-1 md:w-24 bg-black/40 border border-white/10 rounded-lg p-2 text-[10px] text-white outline-none focus:ring-1 focus:ring-blue-500 transition-all" placeholder="النقاط">
+                        <div class="flex gap-1">
+                            <button onclick="adminGrantPoints('${u.id}', 'pts-input-${u.id}', 'add')" class="bg-emerald-600 hover:bg-emerald-500 text-white w-8 h-8 rounded-lg text-[10px] flex items-center justify-center transition-all shadow-lg active:scale-90" title="منح">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                            <button onclick="adminGrantPoints('${u.id}', 'pts-input-${u.id}', 'deduct')" class="bg-rose-600 hover:bg-rose-500 text-white w-8 h-8 rounded-lg text-[10px] flex items-center justify-center transition-all shadow-lg active:scale-90" title="خصم">
+                                <i class="fas fa-minus"></i>
+                            </button>
+                            <button onclick="adminResetPoints('${u.id}')" class="bg-slate-700 hover:bg-slate-600 text-white w-8 h-8 rounded-lg text-[10px] flex items-center justify-center transition-all shadow-lg active:scale-90" title="تصفير النقاط">
+                                <i class="fas fa-sync-alt"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // إدارة طلبات الاستبدال للمسؤول
+        function renderAdminRedemptions(redemptions) {
+            const list = document.getElementById('admin-redemptions-list');
+            const pending = redemptions.filter(r => r.status === 'pending');
+            
+            if(pending.length === 0) {
+                list.innerHTML = `<p class="text-slate-500 text-center py-6 italic text-sm">لا توجد طلبات استبدال معلقة حالياً.</p>`;
+                return;
+            }
+
+            list.innerHTML = pending.map(r => `
+                <div class="bg-white/5 border border-amber-500/30 p-4 rounded-2xl border-r-4 border-r-amber-500">
+                    <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
+                        <div>
+                            <h4 class="text-white font-bold text-sm">${r.userName} يطلب <span class="text-amber-500">${r.prizeTitle}</span></h4>
+                            <p class="text-slate-500 text-[10px] mt-1"><i class="fas fa-phone-alt ml-1"></i> ${r.userPhone} | <i class="fas fa-star ml-1 text-amber-500"></i> ${r.pointsSpent} نقطة</p>
+                        </div>
+                        <button onclick="approveRedemption('${r.id}')" class="w-full md:w-auto bg-amber-500 hover:bg-amber-400 text-slate-950 px-5 py-2 rounded-xl text-xs font-black transition-all active:scale-95">
+                            الموافقة وكتابة تقرير
+                        </button>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // عرض تقارير الجوائز للمستخدم
+        function renderUserRedemptionReports(redemptions) {
+            const container = document.getElementById('approved-rewards-container');
+            const myApproved = redemptions.filter(r => r.userId === localUserId && r.status === 'approved');
+            
+            if (myApproved.length === 0) {
+                container.innerHTML = '';
+                return;
+            }
+
+            container.innerHTML = `
+                <h4 class="text-amber-500 font-bold text-center mb-4 flex items-center justify-center gap-2">
+                    <i class="fas fa-trophy"></i> مبروك! لديك مكافآت مستلمة
+                </h4>
+                ${myApproved.map(r => `
+                    <div class="royal-gold-card rounded-2xl p-6 text-white relative overflow-hidden group">
+                        <div class="absolute top-0 right-0 p-2 opacity-10 text-6xl group-hover:scale-110 transition-transform"><i class="fas fa-medal"></i></div>
+                        <h5 class="text-xl font-black mb-2 flex items-center gap-2">
+                            <i class="fas fa-check-circle text-white/80"></i> تم تسليم: ${r.prizeTitle}
+                        </h5>
+                        <div class="bg-black/20 p-4 rounded-xl border border-white/20">
+                            <p class="text-sm font-bold leading-relaxed">${r.adminReport || 'تم تسليم الجائزة بنجاح.'}</p>
+                        </div>
+                        <div class="mt-4 text-[10px] text-white/60 font-bold italic">تاريخ التسليم: ${new Date(r.updatedAt).toLocaleDateString('ar-EG')}</div>
+                    </div>
+                `).join('')}
+            `;
+        }
+
+        window.approveRedemption = async (redId) => {
+            const report = prompt("اكتب تقرير تسليم الجائزة للمستخدم (مثال: تم تسليم تيشيرت الفريق الأصلي للطالب بمقر الجمعية):");
+            if (report === null) return; // إلغاء
+            
+            try {
+                const redRef = ref(db, `artifacts/${appId}/public/data/redemptions/${redId}`);
+                await update(redRef, {
+                    status: 'approved',
+                    adminReport: report || 'تم تسليم الجائزة بنجاح.',
+                    updatedAt: Date.now()
+                });
+                showToast("تمت الموافقة وإرسال التقرير بنجاح", "success");
+            } catch (e) {
+                showToast("فشل في معالجة الطلب", "error");
+            }
+        };
+
+        window.filterAdminStudents = () => {
+            const searchTerm = document.getElementById('student-search').value.toLowerCase();
+            const filtered = allUsersCache.filter(u => 
+                u.name.toLowerCase().includes(searchTerm) || 
+                (u.phone && u.phone.includes(searchTerm))
+            );
+            renderAdminStudentsManagement(filtered);
+        };
+
+        window.adminGrantPoints = async (userId, inputId, mode) => {
+            const amount = parseInt(document.getElementById(inputId).value);
+            if (isNaN(amount) || amount <= 0) {
+                showToast("يرجى إدخال عدد نقاط صحيح", "error");
+                return;
+            }
+            try {
+                const userRef = ref(db, `artifacts/${appId}/public/data/users/${userId}`);
+                const actualAmount = mode === 'add' ? amount : -amount;
+                
+                await update(userRef, { 
+                    points: increment(actualAmount) 
+                });
+
+                showToast(mode === 'add' ? `تمت إضافة ${amount} نقطة` : `تم خصم ${amount} نقطة`, "success");
+                document.getElementById(inputId).value = '';
+            } catch (e) { showToast("فشل في منح النقاط", "error"); }
+        };
+
+        window.adminResetPoints = async (userId) => {
+            if (!confirm("هل أنت متأكد من تصفير نقاط هذا الطالب نهائياً؟")) return;
+            try {
+                const userRef = ref(db, `artifacts/${appId}/public/data/users/${userId}`);
+                await update(userRef, { 
+                    points: 0 
+                });
+
+                showToast("تم تصفير النقاط بنجاح", "success");
+            } catch (e) { showToast("فشل في تصفير النقاط", "error"); }
+        };
+
+        window.deleteVolunteerRequest = async (id) => {
+            if (!confirm("هل أنت متأكد من حذف هذا الطلب؟")) return;
+            try {
+                await remove(ref(db, `artifacts/${appId}/public/data/volunteers/${id}`));
+                showToast("تم حذف طلب التطوع");
+            } catch (err) { showToast("فشل الحذف", "error"); }
+        };
+
+        window.deletePost = async (id) => {
+            if (!confirm("هل أنت متأكد من حذف هذا المنشور؟")) return;
+            try {
+                await remove(ref(db, `artifacts/${appId}/public/data/posts/${id}`));
+                showToast("تم حذف المنشور بنجاح");
+            } catch (err) { showToast("فشل الحذف", "error"); }
+        };
+
+        function renderAdminPostsManagement(posts) {
+            const container = document.getElementById('admin-posts-list');
+            if (!container) return;
+            
+            const formatDate = (ts) => {
+                if (!ts) return 'تاريخ غير معروف';
+                return new Date(ts).toLocaleDateString('ar-EG', { day: 'numeric', month: 'short', year: 'numeric' });
+            };
+
+            container.innerHTML = posts.map(p => `
+                <div class="bg-white/5 border border-white/5 p-4 md:p-5 rounded-2xl flex items-center justify-between gap-4 hover:bg-white/10 transition-colors group">
+                    <div class="truncate flex-grow">
+                        <p class="font-bold truncate text-xs md:text-sm mb-1">${p.title}</p>
+                        <div class="flex items-center gap-3 text-[10px]">
+                            <span class="${p.type === 'learn' ? 'text-blue-500' : 'text-emerald-500'} font-bold">${p.type === 'learn' ? 'توعية' : 'تطوع'}</span>
+                            <span class="text-slate-500"><i class="far fa-calendar-alt ml-1"></i> ${formatDate(p.createdAt)}</span>
+                        </div>
+                    </div>
+                    <button onclick="deletePost('${p.id}')" class="bg-rose-500/10 text-rose-500 hover:bg-rose-600 hover:text-white w-9 h-9 md:w-10 md:h-10 rounded-xl flex items-center justify-center transition-all border border-rose-500/20 active:scale-90" title="حذف المنشور">
+                        <i class="fas fa-trash-alt text-sm"></i>
+                    </button>
+                </div>
+            `).join('');
+        }
+
+        document.getElementById('admin-form').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            
+            if (!isAdminAuthenticated) {
+                 showToast("غير مصرح لك بالنشر. سجل الدخول كمسؤول.", "error");
+                 return;
+             }
+
+            const btn = document.getElementById('admin-submit-btn');
+            const title = document.getElementById('admin-title').value;
+            const desc = document.getElementById('admin-desc').value;
+            const type = document.querySelector('input[name="post_type"]:checked').value;
+            const imageFile = document.getElementById('admin-image').files[0];
+            const statusEl = document.getElementById('upload-status');
+            const originalBtnContent = '<i class="fas fa-paper-plane"></i> نشر المحتوى ذكياً';
+
+            // إظهار حالة الإرسال فوراً
+            statusEl.classList.remove('hidden');
+            btn.disabled = true;
+            btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> جاري النشر...';
+            
+            try {
+                let imageUrl = '';
+
+                // معالجة الصورة فقط إذا تم اختيار ملف
+                if (imageFile && imageFile.size > 0) {
+                    const formData = new FormData();
+                    formData.append('image', imageFile);
+                    const res = await fetch(`https://api.imgbb.com/1/upload?key=${imgbbAPIKey}`, {
+                        method: 'POST',
+                        body: formData
+                    });
+                    const data = await res.json();
+                    if (data.success) {
+                        imageUrl = data.data.url;
+                    } else {
+                        throw new Error('فشل رفع الصورة لـ ImgBB');
+                    }
+                }
+
+                // إرسال البيانات إلى Realtime Database
+                const postsRef = ref(db, `artifacts/${appId}/public/data/posts`);
+                await push(postsRef, {
+                    title,
+                    description: desc,
+                    type,
+                    imageUrl,
+                    createdAt: Date.now()
+                });
+                
+                showToast('تم النشر بنجاح!');
+                document.getElementById('admin-form').reset();
+                clearImageSelection();
+                setTimeout(() => switchView(type), 100);
+            } catch (err) {
+                console.error(err);
+                showToast(`فشل النشر: ${err.message}`, 'error');
+            } finally {
+                // إخفاء التحميل وإرجاع الزر دائماً لضمان إمكانية النشر مرة أخرى
+                statusEl.classList.add('hidden');
+                btn.disabled = false;
+                btn.innerHTML = originalBtnContent;
+            }
+        });
+
+        // ==========================================
+        // 7. التطوع والنوافذ المنبثقة
+        // ==========================================
+        window.openVolunteerModal = (id, title) => {
+            if (!localUserId) {
+                document.getElementById('register-modal').classList.remove('hidden');
+                return;
+            }
+            selectedCampaignId = id;
+            selectedCampaignTitle = title;
+            document.getElementById('modal-camp-title').innerText = `الانضمام إلى: ${title}`;
+            document.getElementById('volunteer-modal').classList.remove('hidden');
+        };
+
+        window.closeVolunteerModal = () => {
+            document.getElementById('volunteer-modal').classList.add('hidden');
+            document.getElementById('modal-msg').value = '';
+            selectedCampaignId = null;
+        };
+
+        window.submitVolunteerRequest = async () => {
+            const msg = document.getElementById('modal-msg').value;
+            if (msg.trim() === '') {
+                showToast("يرجى كتابة ما تود المساهمة به", "error");
+                return;
+            }
+
+            try {
+                const volRef = ref(db, `artifacts/${appId}/public/data/volunteers`);
+                await push(volRef, {
+                    campaignId: selectedCampaignId,
+                    campaignTitle: selectedCampaignTitle,
+                    userId: localUserId,
+                    userName: userData.name,
+                    userPhone: userData.phone,
+                    message: msg,
+                    createdAt: Date.now()
+                });
+                
+                await window.addPoints(15); // إضافة 15 نقطة للمتطوع
+                showToast("تم إرسال طلب التطوع بنجاح! شكراً لك.");
+                closeVolunteerModal();
+            } catch (err) {
+                console.error(err);
+                showToast("حدث خطأ أثناء إرسال الطلب", "error");
+            }
+        };
+
+        // ==========================================
+        // 8. وظيفة التنقل بين الأقسام
+        // ==========================================
+        window.switchView = (viewId) => {
+            if (viewId === 'admin' && !isAdminAuthenticated) {
+                const pass = prompt("يرجى إدخال كلمة مرور الإدارة:");
+                if (pass === '1343') {
+                    isAdminAuthenticated = true;
+                    localStorage.setItem('isAdminAuthenticated', 'true');
+                    showToast("أهلاً بك أيها المسؤول!", "success");
+                } else {
+                    showToast("كلمة المرور غير صحيحة!", "error");
+                    return;
+                }
+            }
+            
+            // إخفاء كل الأقسام
+            document.querySelectorAll('.view-section').forEach(el => el.classList.remove('active'));
+            // إظهار القسم المطلوب
+            const target = document.getElementById(`view-${viewId}`);
+            if(target) {
+                target.classList.add('active');
+            }
+
+            // تحديث الروابط في الديسكتوب والسايد بار
+            document.querySelectorAll('.nav-link-desktop, .sidebar-link').forEach(btn => {
+                if (btn.dataset.target === viewId) {
+                    btn.classList.add('active');
+                    if (btn.classList.contains('nav-link-desktop')) {
+                        btn.classList.replace('text-slate-400', 'text-blue-500');
+                    }
+                } else {
+                    btn.classList.remove('active');
+                    if (btn.classList.contains('nav-link-desktop')) {
+                        btn.classList.replace('text-blue-500', 'text-slate-400');
+                        btn.classList.add('hover:text-white');
+                    }
+                }
+            });
+        };
+    </script>
+</body>
+</html>
